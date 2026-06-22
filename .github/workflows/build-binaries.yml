@@ -40,7 +40,7 @@ jobs:
 
     steps:
       - name: Check out source
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Clone vcpkg
         shell: pwsh
@@ -100,7 +100,7 @@ jobs:
 
     steps:
       - name: Check out installer source
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Download Linux x64 payload
         uses: actions/download-artifact@v8
@@ -138,7 +138,7 @@ jobs:
 
     steps:
       - name: Check out installer source
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Download Windows x64 payload
         uses: actions/download-artifact@v8
